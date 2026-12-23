@@ -1,7 +1,5 @@
 ### Hey, I'm Gabriel.
 
-<img align="right" width="250" src="https://media1.tenor.com/m/ZfCq63joLgIAAAAd/bat-signal.gif" alt="Bat-Signal" />
-
 I'm a software development student from Brazil, currently studying at SENAI and working on Java and Spring Boot projects.
 
 - Interested in backend development and open source.
@@ -9,8 +7,6 @@ I'm a software development student from Brazil, currently studying at SENAI and 
 - Looking for my first software development internship.
 
 [Email](mailto:alwisgabriel@gmail.com)
-
-<br clear="all" />
 
 ### Technologies
 
