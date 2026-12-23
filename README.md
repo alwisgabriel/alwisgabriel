@@ -56,6 +56,6 @@ I contribute to [Slynx](https://github.com/Slynx-Language), an experimental prog
 
 ---
 
-<p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=alwisgabriel&amp;theme=github-compact&amp;hide_border=true&amp;hide_title=true" alt="GitHub contribution activity" width="100%" /></p>
+<p align="center"><img src="./assets/activity-dec-2026.svg" alt="GitHub contribution activity" width="100%" /></p>
 
 <!-- Layout inspired by https://github.com/Anmol-Baranwal/Anmol-Baranwal -->
