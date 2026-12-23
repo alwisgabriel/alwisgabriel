@@ -1,46 +1,57 @@
 <h1 align="center">Gabriel Alves</h1>
 
 <p align="center">
-  <a href="https://tenor.com/view/bat-signal-gif-26899554">
-    <img src="https://media1.tenor.com/m/ZfCq63joLgIAAAAd/bat-signal.gif" alt="The Bat-Signal glowing in the night sky" width="640" />
-  </a>
+  <strong>Software Development Student &nbsp;·&nbsp; Backend Java</strong>
 </p>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;duration=2800&amp;pause=1400&amp;color=F0C419&amp;center=true&amp;vCenter=true&amp;width=650&amp;height=35&amp;lines=Backend+developer;Building+with+Java+and+Spring;Learning+through+real+projects" alt="Animated introduction" />
+  Building APIs, exploring software design, and contributing to open source.
 </p>
-
 <p align="center">
-  <a href="mailto:alwisgabriel@gmail.com">Email</a>
-  &nbsp;·&nbsp;
-  <a href="https://instagram.com/alwisgabriel">Instagram</a>
+  <a href="mailto:alwisgabriel@gmail.com">Contact</a>
+  &nbsp; / &nbsp;
+  <a href="https://github.com/alwisgabriel?tab=repositories">Repositories</a>
 </p>
 
 ---
 
-<h2 align="center">Selected Projects</h2>
+### 01 / Selected work
 
-<table align="center" width="100%">
-  <tbody>
-    <tr>
-      <td align="center" width="50%">
-        <a href="https://github.com/alwisgabriel/planejador-viagem"><strong>Travel Planner</strong></a><br />
-        AI travel itineraries · Java 21 · Spring Boot · Hexagonal architecture · TDD
-      </td>
-      <td align="center" width="50%">
-        <a href="https://github.com/alwisgabriel/CRMempresarial"><strong>CRM Empresarial</strong></a><br />
-        Full-stack CRM · Java · Spring Boot · React · PostgreSQL · Docker
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="50%">
-        <a href="https://github.com/alwisgabriel/Nucita-Lanches"><strong>Nucita Lanches</strong></a><br />
-        Restaurant system for products, tables, and orders
-      </td>
-      <td align="center" width="50%">
-        <a href="https://github.com/alwisgabriel/enquadra-preview"><strong>Enquadra</strong></a><br />
-        Browser-based profile photo adjustment and preview
-      </td>
-    </tr>
-  </tbody>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/alwisgabriel/planejador-viagem">Travel Planner ↗</a></h3>
+      <p>REST API for travel planning with AI-generated itineraries. A learning project exploring layered boundaries, automated tests and external integrations.</p>
+      <p><code>Java 21</code> <code>Spring Boot</code> <code>PostgreSQL</code></p>
+      <a href="https://github.com/alwisgabriel/planejador-viagem#readme">Documentation &amp; demo</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/alwisgabriel/enquadra-preview">Enquadra ↗</a></h3>
+      <p>Browser-based profile photo preview with image positioning, zoom and circular cropping guides. Images stay in the browser.</p>
+      <p><code>JavaScript</code> <code>HTML</code> <code>CSS</code></p>
+      <a href="https://github.com/alwisgabriel/enquadra-preview#readme">Documentation &amp; demo</a>
+    </td>
+  </tr>
 </table>
+
+### 02 / Open source
+
+**[Slynx Language](https://github.com/Slynx-Language)** — Experimental programming language for user interfaces.
+
+Selected contributions:
+
+- [Compiler: while loop support](https://github.com/Slynx-Language/slynx/pull/72)
+- [Web: MDX support and documentation improvements](https://github.com/Slynx-Language/slynx-web/pull/33)
+- [Web: internationalization proposal](https://github.com/Slynx-Language/slynx-web/pull/34)
+
+### 03 / Technical focus
+
+| Backend | Frontend | Engineering |
+| :--- | :--- | :--- |
+| Java · Spring Boot | JavaScript · TypeScript | Git · Linux |
+| REST APIs · PostgreSQL | React · Next.js | Docker · Automated testing |
+
+Currently deepening my backend fundamentals through practical projects, with a focus on reliable APIs, relational databases and maintainable code.
+
+---
+
+<p align="center"><sub>Always learning. Building with purpose.</sub></p>
