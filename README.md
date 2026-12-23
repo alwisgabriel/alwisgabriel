@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/profile-banner-hd.png" alt="Full Stack Developer" width="100%" />
+  <img src="./assets/full-stack-2048.webp" alt="Full Stack Developer" width="100%" />
   <br><br>
   <a href="mailto:alwisgabriel@gmail.com"><img src="https://img.shields.io/badge/Email-d5d5d5?style=for-the-badge&logo=gmail&logoColor=0A0209" alt="Email" /></a>
   <a href="https://github.com/alwisgabriel?tab=repositories"><img src="https://img.shields.io/badge/GitHub-d5d5d5?style=for-the-badge&logo=github&logoColor=0A0209" alt="Repositories" /></a>
