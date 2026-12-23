@@ -55,4 +55,4 @@ I contribute to [Slynx](https://github.com/Slynx-Language), an experimental prog
 
 <!-- Layout inspired by https://github.com/Anmol-Baranwal/Anmol-Baranwal -->
 
-<img src="./assets/gabriel.gif" width="100%" alt="Gabriel coding by a rainy window at night in pixel art" />
+<img src="https://raw.githubusercontent.com/alwisgabriel/alwisgabriel/main/assets/gabriel.gif?v=6aec7dfc" width="100%" alt="Gabriel coding by a rainy window at night in pixel art" />
