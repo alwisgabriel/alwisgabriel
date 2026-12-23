@@ -52,10 +52,4 @@ I contribute to [Slynx](https://github.com/Slynx-Language), an experimental prog
 
 > More projects in my [repositories](https://github.com/alwisgabriel?tab=repositories).
 
-<br>
-
----
-
-<p align="center"><img src="./assets/activity-dec-2026.svg" alt="GitHub contribution activity" width="100%" /></p>
-
 <!-- Layout inspired by https://github.com/Anmol-Baranwal/Anmol-Baranwal -->
