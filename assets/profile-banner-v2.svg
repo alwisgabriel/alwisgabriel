@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">Gabriel Alves — Backend Java</title><desc id="desc">Dark technical portfolio banner with a copper accent and abstract software architecture diagram.</desc>
+<defs>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#253140" stroke-width="1" opacity=".48"/></pattern>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101720"/><stop offset="1" stop-color="#0b1017"/></linearGradient>
+  <linearGradient id="edge" x1="0" x2="1"><stop stop-color="#e0ad77"/><stop offset="1" stop-color="#e0ad77" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1200" height="340" rx="18" fill="url(#bg)"/>
+<rect x="1" y="1" width="1198" height="338" rx="17" fill="none" stroke="#34404d"/>
+<rect x="1" y="1" width="1198" height="338" rx="17" fill="url(#grid)"/>
+<path d="M44 40H1156" stroke="#33404c"/><path d="M44 300H1156" stroke="#33404c"/>
+<circle cx="52" cy="24" r="3" fill="#e0ad77"/><text x="66" y="28" fill="#a1adbb" font-family="monospace" font-size="12" letter-spacing="2">DEVELOPER / PORTFOLIO</text>
+<text x="1155" y="28" text-anchor="end" fill="#a1adbb" font-family="monospace" font-size="12" letter-spacing="2">BR · OPEN SOURCE</text>
+<text x="56" y="113" fill="#e0ad77" font-family="monospace" font-size="15" letter-spacing="3">01 / SOFTWARE ENGINEERING</text>
+<text x="52" y="185" fill="#f1f4f8" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="67" letter-spacing="-3">Gabriel Alves</text>
+<text x="56" y="226" fill="#b9c4d0" font-family="monospace" font-size="20">Backend Java · Software Development Student</text>
+<path d="M56 252H540" stroke="url(#edge)" stroke-width="2"/>
+<text x="56" y="279" fill="#8190a1" font-family="monospace" font-size="14">BUILDING SYSTEMS. LEARNING BY DOING.</text>
+<g fill="none" stroke="#53677a" stroke-width="1.4">
+<path d="M826 99H891V170H968M826 237H891V170M1045 170H1105V99M1105 170V237"/>
+<path d="M891 99H944M891 237H944" stroke-dasharray="4 5"/>
+</g>
+<g fill="#151e28" stroke="#42576a">
+<rect x="744" y="78" width="82" height="42" rx="6"/><rect x="744" y="216" width="82" height="42" rx="6"/>
+<rect x="968" y="147" width="77" height="46" rx="6" stroke="#e0ad77"/>
+<rect x="1071" y="78" width="84" height="42" rx="6"/><rect x="1071" y="216" width="84" height="42" rx="6"/>
+</g>
+<g fill="#cbd5e1" font-family="monospace" font-size="12" text-anchor="middle">
+<text x="785" y="103">HTTP</text><text x="785" y="241">TESTS</text><text x="1006" y="174" fill="#e0ad77">JAVA</text><text x="1113" y="103">DATA</text><text x="1113" y="241">API</text>
+</g>
+<circle cx="891" cy="170" r="4" fill="#e0ad77"/>
+<text x="56" y="323" fill="#8190a1" font-family="monospace" font-size="12">github.com/alwisgabriel</text>
+<text x="1155" y="323" fill="#8190a1" text-anchor="end" font-family="monospace" font-size="12">JAVA / SPRING / WEB</text>
+</svg>
