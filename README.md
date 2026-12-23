@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/full-stack-black.png" alt="Full Stack Developer" width="100%" />
+  <img src="./assets/gabriel.jpg" alt="Gabriel Alves — Backend developer" width="100%" />
   <br><br>
   <a href="mailto:alwisgabriel@gmail.com"><img src="https://img.shields.io/badge/Email-d5d5d5?style=for-the-badge&logo=gmail&logoColor=0A0209" alt="Email" /></a>
   <a href="https://github.com/alwisgabriel?tab=repositories"><img src="https://img.shields.io/badge/GitHub-d5d5d5?style=for-the-badge&logo=github&logoColor=0A0209" alt="Repositories" /></a>
@@ -53,3 +53,5 @@ I contribute to [Slynx](https://github.com/Slynx-Language), an experimental prog
 > More projects in my [repositories](https://github.com/alwisgabriel?tab=repositories).
 
 <!-- Layout inspired by https://github.com/Anmol-Baranwal/Anmol-Baranwal -->
+
+<img src="./assets/gabriel.gif" width="100%" alt="Gabriel coding by a rainy window at night in pixel art" />
