@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/gabriel.jpg" alt="Gabriel Alves — Fullstack developer" width="100%" />
+  <img src="./assets/banner-animado.gif" alt="Gabriel Alves — Fullstack developer" width="100%" />
   <br><br>
   <a href="https://www.linkedin.com/in/gabriel-alves1212/"><img src="https://img.shields.io/badge/LinkedIn-d5d5d5?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="mailto:alwisgabriel@gmail.com"><img src="https://img.shields.io/badge/Email-d5d5d5?style=for-the-badge&logo=gmail&logoColor=0A0209" alt="Email" /></a>
