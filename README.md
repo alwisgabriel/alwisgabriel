@@ -47,7 +47,23 @@ I contribute to [Slynx](https://github.com/Slynx-Language), an experimental prog
 
 <br>
 
-# My Projects
+# Featured project
+
+## Entre Prateleiras — Inventory & Orders API
+
+A TypeScript REST API for small retailers, with PostgreSQL-backed inventory, transactional order creation and cancellation, and JWT authentication. The project focuses on keeping stock consistent under concurrent requests.
+
+**Stack:** TypeScript · Fastify · PostgreSQL · Docker
+
+[Repository](https://github.com/alwisgabriel/api-estoque) · [Architecture](https://github.com/alwisgabriel/api-estoque/blob/main/docs/architecture.md)
+
+<a href="https://github.com/alwisgabriel/api-estoque">
+  <img src="https://raw.githubusercontent.com/alwisgabriel/api-estoque/main/docs/architecture.svg" width="100%" alt="Architecture diagram for the Entre Prateleiras inventory and orders API" />
+</a>
+
+<br>
+
+# More projects
 
 - **[Travel Planner](https://github.com/alwisgabriel/planejador-viagem)** — Java REST API for generating travel itineraries, built to explore Spring Boot, testing and external integrations.
 - **[Enquadra](https://github.com/alwisgabriel/enquadra-preview)** — A browser-based tool for previewing and adjusting profile pictures.
